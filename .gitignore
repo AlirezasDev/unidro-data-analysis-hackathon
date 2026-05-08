@@ -1,0 +1,38 @@
+# Python bytecode files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Data files (large)
+train/
+test-rqd/
+data/
+*.zip
+*.xlsx
+*.xls
+
+# Output files
+output.txt
+output.csv
+submission.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+*.tmp
+temp_*.png
+temp_*.jpg
